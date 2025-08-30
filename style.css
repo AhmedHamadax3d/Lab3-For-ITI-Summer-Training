@@ -1,0 +1,280 @@
+*{
+    margin: 10;
+}
+.main-div{
+    border: 5px gray solid;
+    margin-left: 400px;
+    margin-right: 400px;
+    
+}
+.div1{
+    background-color: rgb(247, 139, 230);
+    margin: 30px;
+}
+img{
+    width: 100px;
+    height: 100;
+    
+}
+#img2{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    padding: 50px;
+
+}
+#img1{
+    width: 120px;
+    height: 120px;
+    padding: 50px;
+    padding-left: 80px;
+}
+#p1{
+    display: inline-block;
+    text-align: center;
+    padding-bottom: 10px;
+    
+}
+
+.div2{
+    background-color: rgb(247, 139, 230);
+    margin: 30px;
+}
+a,.div2{
+    color: red;
+    padding: 10px 10px 5px 10px;
+    text-align: center;
+    word-spacing: 10px;
+    
+}
+
+.div3{
+    background-color: rgb(247, 139, 230);
+    margin: 30px;
+}
+
+h2{
+    text-decoration: underline;
+    padding: 10px;
+}
+#p2,.div3{
+    padding-left:15px ;
+    font-weight: bold;
+}
+#ulcolor{
+    color: red;
+    padding-bottom: 20px;
+    font-weight: bold;
+}
+
+.div4{
+    background-color: rgb(247, 139, 230);  
+    margin: 30px;
+    text-align: center;
+    
+}
+
+.task2 {
+    background-color: rgb(236, 236, 236);
+    margin: 10px;
+    width: 100%;
+    height: auto; 
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.task2 h1 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.div5 {
+    border: 1px solid gray;
+    background-color: whitesmoke;
+    width: 30%;
+    padding: 10px;
+    text-align: center;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
+
+.div5 h4, 
+.div5 img, 
+.div5 p {
+    margin: 10px 0;
+}
+
+.div5 img {
+    max-width: 100%;
+    height: auto;
+}
+.task2{
+    background-color: rgb(236, 236, 236);
+    margin: 10px;
+    width: 100%;
+    height: 400px;
+}
+
+.table {
+    width: 500px;               
+    margin: 20px auto;        
+    border-collapse: collapse; 
+    border-bottom: green 3px solid;
+}
+
+th, td {
+    border: 1px #ccc;    
+    padding: 12px;            
+    text-align: center;      
+}
+
+#tr1{
+    background-color: green;
+    color: white;
+}
+#tr3{
+    background-color: rgb(224, 224, 224);
+    color: green;
+}
+
+.task4{
+    border: 5px solid blue;
+    width: 800px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+header{
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px;
+
+}
+.content{
+    display: flex;
+    flex:1;
+}
+
+aside {
+    background-color:bisque;
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+}
+
+main{
+    flex: 1;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+footer{
+    background-color: brown;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 15px;
+}
+
+
+
+
+
+.container {
+display: flex;
+gap: 40px;
+flex-wrap: wrap;
+justify-content: center;
+background-color: #007BFF;
+padding: 40px;
+border-radius: 10px;
+}
+
+.form-wrapper {
+background-color: #fff;
+border-radius: 8px;
+box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+padding: 30px 20px;
+}
+
+.signup-form {
+width: 300px;
+}
+
+.login-form {
+width: 260px;
+padding: 20px 20px;
+height: 350px;
+}
+
+.form-wrapper h2 {
+margin-bottom: 10px;
+text-align: center;
+text-decoration: none;
+}
+
+.form-wrapper p {
+font-size: 14px;
+color: #555;
+text-align: center;
+margin-bottom: 10px;
+}
+
+.form-wrapper form {
+display: flex;
+flex-direction: column;
+}
+
+.form-wrapper label {
+margin: 5px 0 3px;
+font-size: 14px;
+color: #333;
+}
+
+.form-wrapper input {
+padding: 10px;
+margin-bottom: 10px;
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+
+.form-wrapper button {
+padding: 10px;
+background-color: #33c3aa;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+
+.form-wrapper .terms {
+font-size: 12px;
+margin-top: 10px;
+text-align: center;
+}
+
+.form-wrapper .terms a,
+.form-wrapper .switch a {
+color: #007BFF;
+text-decoration: none;
+}
+
+.form-wrapper .switch {
+font-size: 13px;
+text-align: center;
+margin-top: 10px;
+}
